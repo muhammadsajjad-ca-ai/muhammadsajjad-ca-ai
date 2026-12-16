@@ -12,13 +12,14 @@ I help entrepreneurs, freelancers and SMEs launch and run businesses in **Pakist
 | Tax | FBR income tax, sales tax and withholding returns, NTN / STRN registration, UK tax |
 | Accounting | Bookkeeping, financial statements, QuickBooks and Odoo ERP |
 | Payments | Payoneer and Airwallex partner: account setup for freelancers and e-commerce sellers |
+| Website development | Business websites, portfolios and landing pages |
 
 ## Experience
 
 | Role | Organisation | Since |
 |---|---|---|
 | Founder & CEO | Grashie Technologix | May 2025 |
-| Tax Associate | H.S. & Co. Chartered Accountants | Jun 2025 |
+| Tax Associate | Khubaib and Company | Jun 2025 |
 | Partner | Payoneer and Airwallex | Jan 2025 |
 
 CA Finalist at the Institute of Chartered Accountants of Pakistan (ICAP).
