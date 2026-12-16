@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Muhammad Sajjad
 
-<!--
-**muhammadsajjad-ca-ai/muhammadsajjad-ca-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Accountant & Tax Consultant | Founder & CEO, Grashie Technologix**
 
-Here are some ideas to get you started:
+I help entrepreneurs, freelancers and SMEs launch and run businesses in **Pakistan, the UK and the USA**: company formation, tax compliance, bookkeeping and cross-border payments. Based in Lahore, Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+| Area | Services |
+|---|---|
+| Company formation | Pakistan (SECP) incorporation, US LLCs, UK Ltd companies |
+| Tax | FBR income tax, sales tax and withholding returns, NTN / STRN registration, UK tax |
+| Accounting | Bookkeeping, financial statements, QuickBooks and Odoo ERP |
+| Payments | Payoneer and Airwallex partner: account setup for freelancers and e-commerce sellers |
+
+## Experience
+
+| Role | Organisation | Since |
+|---|---|---|
+| Founder & CEO | Grashie Technologix | May 2025 |
+| Tax Associate | H.S. & Co. Chartered Accountants | Jun 2025 |
+| Partner | Payoneer and Airwallex | Jan 2025 |
+
+CA Finalist at the Institute of Chartered Accountants of Pakistan (ICAP).
+
+## Connect
+
+[Website](https://muhammadsajjad-ca-ai.github.io/) · [LinkedIn](https://www.linkedin.com/in/muhammad-sajjad-3ba4352a2/) · [Grashie Technologix](https://grashietechnologix.com/) · WhatsApp: +92 323 0270262
